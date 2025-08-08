@@ -1,0 +1,18 @@
+{
+  "My First Survey": {
+    "Main Page": {
+      "Favorite Color": {
+        "Description": "Choose the color you like the most.",
+        "Answers": ["Red", "Green", "Blue"]
+      },
+      "Pet Preference": {
+        "Description": "Which pet do you prefer?",
+        "Answers": ["Dog", "Cat", "Bird"]
+      },
+      "Meal of the Day": {
+        "Description": "Your favorite meal time?",
+        "Answers": ["Breakfast", "Lunch", "Dinner"]
+      }
+    }
+  }
+}

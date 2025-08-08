@@ -1,0 +1,2 @@
+test.survey.user1@gmail.com
+test.survey.user2@yahoo.com
